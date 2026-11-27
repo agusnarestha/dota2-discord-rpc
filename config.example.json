@@ -1,0 +1,6 @@
+{
+  "discordClientId": "PASTE_HERE",
+  "port": 37015,
+  "menuPresence": true,
+  "idleTimeoutSec": 30
+}

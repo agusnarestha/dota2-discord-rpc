@@ -1,0 +1,12 @@
+{
+  "map": {
+    "matchid": "1234567890",
+    "game_state": "DOTA_GAMERULES_STATE_GAME_IN_PROGRESS",
+    "clock_time": 2052,
+    "radiant_score": 23,
+    "dire_score": 19,
+    "game_mode": "DOTA_GAMEMODE_ALL_PICK_RANKED"
+  },
+  "player": { "team_name": "radiant", "kills": 5, "deaths": 2, "assists": 7 },
+  "hero": { "name": "npc_dota_hero_juggernaut", "level": 12 }
+}
